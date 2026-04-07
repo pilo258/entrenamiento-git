@@ -1,4 +1,5 @@
 Ingenieria Informatica
 UCC
 mi meta: que me vaya bien en los dos cuatrimestras
-
+practica1
+python
